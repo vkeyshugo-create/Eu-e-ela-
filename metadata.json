@@ -1,0 +1,8 @@
+{
+  "name": "Obsidian Vault - Media & Notes",
+  "description": "A high-end media vault themed in deep black and purple, allowing users to store links, images, and videos in organized folders with AI-powered categorization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
